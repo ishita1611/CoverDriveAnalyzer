@@ -1,0 +1,682 @@
+[
+    {
+        "bat_angle": 129.3222533257714,
+        "head_stillness": 20.419003244093165,
+        "foot_movement": 82.2102798938266
+    },
+    {
+        "bat_angle": 154.6121467997177,
+        "head_stillness": 20.456973144500562,
+        "foot_movement": 83.42166055650102
+    },
+    {
+        "bat_angle": 163.26772415080438,
+        "head_stillness": 20.519588087581564,
+        "foot_movement": 83.3881812710728
+    },
+    {
+        "bat_angle": 163.23052649582144,
+        "head_stillness": 20.96093006424941,
+        "foot_movement": 83.36958462972291
+    },
+    {
+        "bat_angle": 172.74569617413755,
+        "head_stillness": 20.798183894747684,
+        "foot_movement": 82.21357636274082
+    },
+    {
+        "bat_angle": 171.1019180501354,
+        "head_stillness": 21.38795252899679,
+        "foot_movement": 81.20440587963907
+    },
+    {
+        "bat_angle": 174.90273239945867,
+        "head_stillness": 21.346036705574672,
+        "foot_movement": 80.70646603332537
+    },
+    {
+        "bat_angle": 175.78155674724704,
+        "head_stillness": 21.204620660359915,
+        "foot_movement": 80.90736942249521
+    },
+    {
+        "bat_angle": 177.36560993054152,
+        "head_stillness": 21.118186802308436,
+        "foot_movement": 81.62424044747071
+    },
+    {
+        "bat_angle": 179.37017697071823,
+        "head_stillness": 21.2479769074687,
+        "foot_movement": 81.29802950802636
+    },
+    {
+        "bat_angle": 179.46696419553427,
+        "head_stillness": 21.260437656535522,
+        "foot_movement": 80.92537936489555
+    },
+    {
+        "bat_angle": 179.87860361099894,
+        "head_stillness": 20.989005026151087,
+        "foot_movement": 80.21755301129106
+    },
+    {
+        "bat_angle": 177.14573682836792,
+        "head_stillness": 20.734443229775643,
+        "foot_movement": 80.37664013601524
+    },
+    {
+        "bat_angle": 176.67929420397755,
+        "head_stillness": 20.57666210123274,
+        "foot_movement": 79.90592825859132
+    },
+    {
+        "bat_angle": 176.76271532846587,
+        "head_stillness": 20.576687337834063,
+        "foot_movement": 79.7356159264437
+    },
+    {
+        "bat_angle": 176.57300822056837,
+        "head_stillness": 20.59173599373868,
+        "foot_movement": 79.77538076228339
+    },
+    {
+        "bat_angle": 176.2363204728757,
+        "head_stillness": 20.745949356637055,
+        "foot_movement": 80.6271964907872
+    },
+    {
+        "bat_angle": 176.43637405655113,
+        "head_stillness": 20.94279865816186,
+        "foot_movement": 81.2631580807947
+    },
+    {
+        "bat_angle": 177.82039880589895,
+        "head_stillness": 21.336627301953865,
+        "foot_movement": 81.07375411991121
+    },
+    {
+        "bat_angle": 177.03510810179702,
+        "head_stillness": 21.48563513204637,
+        "foot_movement": 81.1633134679089
+    },
+    {
+        "bat_angle": 171.37145436583396,
+        "head_stillness": 21.42745815807333,
+        "foot_movement": 79.48360082182325
+    },
+    {
+        "bat_angle": 169.15659050559395,
+        "head_stillness": 21.934926196030695,
+        "foot_movement": 80.83401921107368
+    },
+    {
+        "bat_angle": 165.2537599102181,
+        "head_stillness": 21.876467533196156,
+        "foot_movement": 80.56296829911423
+    },
+    {
+        "bat_angle": 162.39536001066327,
+        "head_stillness": 22.179933498854215,
+        "foot_movement": 79.41137273554467
+    },
+    {
+        "bat_angle": 160.6143487872748,
+        "head_stillness": 21.633467995341746,
+        "foot_movement": 79.28362539323655
+    },
+    {
+        "bat_angle": 157.5671615658501,
+        "head_stillness": 21.15764399039602,
+        "foot_movement": 79.02457856176713
+    },
+    {
+        "bat_angle": 157.32242895490458,
+        "head_stillness": 21.191087098406065,
+        "foot_movement": 78.07533158470656
+    },
+    {
+        "bat_angle": 155.5137541328751,
+        "head_stillness": 21.499945682863554,
+        "foot_movement": 79.02630789066271
+    },
+    {
+        "bat_angle": 151.07686667032843,
+        "head_stillness": 21.359509971952033,
+        "foot_movement": 79.14809427288702
+    },
+    {
+        "bat_angle": 146.8585640757167,
+        "head_stillness": 21.053877878992928,
+        "foot_movement": 78.48382035927554
+    },
+    {
+        "bat_angle": 146.80736217891078,
+        "head_stillness": 20.573087254523024,
+        "foot_movement": 78.40996267714635
+    },
+    {
+        "bat_angle": 142.73232189868662,
+        "head_stillness": 20.776024675235693,
+        "foot_movement": 78.81296650745091
+    },
+    {
+        "bat_angle": 139.78288810846223,
+        "head_stillness": 21.467689135476896,
+        "foot_movement": 78.83580758607481
+    },
+    {
+        "bat_angle": 138.57148475147423,
+        "head_stillness": 21.61722828020586,
+        "foot_movement": 78.90465434201732
+    },
+    {
+        "bat_angle": 126.38896580047808,
+        "head_stillness": 21.779677393219867,
+        "foot_movement": 79.0799585520774
+    },
+    {
+        "bat_angle": 133.9624911443213,
+        "head_stillness": 22.50912241667633,
+        "foot_movement": 79.10885486582626
+    },
+    {
+        "bat_angle": 130.1238252266453,
+        "head_stillness": 23.292119922074935,
+        "foot_movement": 78.49436617694651
+    },
+    {
+        "bat_angle": 116.96248000562184,
+        "head_stillness": 24.003861364969918,
+        "foot_movement": 78.52644492208026
+    },
+    {
+        "bat_angle": 119.669504777225,
+        "head_stillness": 24.83328467952428,
+        "foot_movement": 78.37192638436144
+    },
+    {
+        "bat_angle": 122.74401363424957,
+        "head_stillness": 25.323109347853613,
+        "foot_movement": 77.69579853698914
+    },
+    {
+        "bat_angle": 121.31105236539997,
+        "head_stillness": 25.544795292924793,
+        "foot_movement": 77.0948928370663
+    },
+    {
+        "bat_angle": 141.28281041186298,
+        "head_stillness": 24.954909590675328,
+        "foot_movement": 77.42001889260858
+    },
+    {
+        "bat_angle": 134.44556518947005,
+        "head_stillness": 23.617463051455807,
+        "foot_movement": 76.37646669888258
+    },
+    {
+        "bat_angle": 94.96116185304118,
+        "head_stillness": 23.548224457491465,
+        "foot_movement": 76.05771113500275
+    },
+    {
+        "bat_angle": 95.04229059820932,
+        "head_stillness": 24.509379509336956,
+        "foot_movement": 74.37481183155728
+    },
+    {
+        "bat_angle": 80.33449079239915,
+        "head_stillness": 25.313835934314103,
+        "foot_movement": 74.65711751014145
+    },
+    {
+        "bat_angle": 76.13809012307969,
+        "head_stillness": 26.030750944557468,
+        "foot_movement": 73.0727632245098
+    },
+    {
+        "bat_angle": 72.68022442051334,
+        "head_stillness": 25.373320410343197,
+        "foot_movement": 70.20425575722552
+    },
+    {
+        "bat_angle": 70.79952108003556,
+        "head_stillness": 24.5298993517556,
+        "foot_movement": 70.46757081720692
+    },
+    {
+        "bat_angle": 74.81320360971483,
+        "head_stillness": 24.058040338031095,
+        "foot_movement": 69.62082584496547
+    },
+    {
+        "bat_angle": 73.70177093513485,
+        "head_stillness": 24.28163256996908,
+        "foot_movement": 68.28405900184939
+    },
+    {
+        "bat_angle": 66.6380685935754,
+        "head_stillness": 24.3799609094567,
+        "foot_movement": 66.22183915285899
+    },
+    {
+        "bat_angle": 65.68843225518461,
+        "head_stillness": 24.886054069738694,
+        "foot_movement": 65.64690830701358
+    },
+    {
+        "bat_angle": 63.9225398039709,
+        "head_stillness": 26.47360528731554,
+        "foot_movement": 65.04452714292694
+    },
+    {
+        "bat_angle": 68.03994202109004,
+        "head_stillness": 27.354255222121065,
+        "foot_movement": 66.68569372433551
+    },
+    {
+        "bat_angle": 67.48935617774178,
+        "head_stillness": 28.754313401810382,
+        "foot_movement": 67.01998824050436
+    },
+    {
+        "bat_angle": 65.28837451052021,
+        "head_stillness": 29.007019158562017,
+        "foot_movement": 66.54467450815801
+    },
+    {
+        "bat_angle": 66.29513545965904,
+        "head_stillness": 28.54835595149863,
+        "foot_movement": 66.31890289447257
+    },
+    {
+        "bat_angle": 68.73652951152718,
+        "head_stillness": 28.350713743540933,
+        "foot_movement": 66.01669444288778
+    },
+    {
+        "bat_angle": 68.763203469388,
+        "head_stillness": 28.02333894228758,
+        "foot_movement": 65.95563677543439
+    },
+    {
+        "bat_angle": 63.0287343658469,
+        "head_stillness": 29.609134001548938,
+        "foot_movement": 65.88380680261893
+    },
+    {
+        "bat_angle": 61.34451144180414,
+        "head_stillness": 29.94429054255755,
+        "foot_movement": 64.94711718426993
+    },
+    {
+        "bat_angle": 59.82197720020294,
+        "head_stillness": 31.419697088702005,
+        "foot_movement": 63.64576213454266
+    },
+    {
+        "bat_angle": 61.15363429116916,
+        "head_stillness": 30.811502262381858,
+        "foot_movement": 60.854030640022714
+    },
+    {
+        "bat_angle": 58.9849843867958,
+        "head_stillness": 30.538041004629935,
+        "foot_movement": 62.577089974452306
+    },
+    {
+        "bat_angle": 51.76550574121359,
+        "head_stillness": 31.837903725578492,
+        "foot_movement": 63.4934832475849
+    },
+    {
+        "bat_angle": 50.49266810507716,
+        "head_stillness": 31.701233469730447,
+        "foot_movement": 63.475733176075636
+    },
+    {
+        "bat_angle": 50.999116030817106,
+        "head_stillness": 31.601078636661647,
+        "foot_movement": 64.38918746457658
+    },
+    {
+        "bat_angle": 49.87880419794272,
+        "head_stillness": 28.388013359128305,
+        "foot_movement": 62.252678079059386
+    },
+    {
+        "bat_angle": 52.456175133548655,
+        "head_stillness": 26.85850660510519,
+        "foot_movement": 61.597912782941165
+    },
+    {
+        "bat_angle": 60.94276357971977,
+        "head_stillness": 29.234210815907478,
+        "foot_movement": 63.75805165380437
+    },
+    {
+        "bat_angle": 110.56085179060867,
+        "head_stillness": 29.452643924530364,
+        "foot_movement": 73.1242747995073
+    },
+    {
+        "bat_angle": 111.84802549150601,
+        "head_stillness": 31.45543290373874,
+        "foot_movement": 76.9830173003437
+    },
+    {
+        "bat_angle": 70.6797635707706,
+        "head_stillness": 28.53004813270133,
+        "foot_movement": 78.14984149312671
+    },
+    {
+        "bat_angle": 63.10436127623194,
+        "head_stillness": 27.167689472603097,
+        "foot_movement": 77.62434526290214
+    },
+    {
+        "bat_angle": 60.16645389940072,
+        "head_stillness": 24.085582700511086,
+        "foot_movement": 75.51618070795901
+    },
+    {
+        "bat_angle": 48.596423622051816,
+        "head_stillness": 25.33338346453442,
+        "foot_movement": 71.43990844305006
+    },
+    {
+        "bat_angle": 129.39769618326594,
+        "head_stillness": 24.426163333618586,
+        "foot_movement": 71.52714513585737
+    },
+    {
+        "bat_angle": 110.81413408607686,
+        "head_stillness": 22.41442644909407,
+        "foot_movement": 71.0463476970122
+    },
+    {
+        "bat_angle": 127.56140188743231,
+        "head_stillness": 23.44354791088303,
+        "foot_movement": 73.536690047942
+    },
+    {
+        "bat_angle": 123.58678494970843,
+        "head_stillness": 27.137447063839446,
+        "foot_movement": 69.92914607915269
+    },
+    {
+        "bat_angle": 140.54482949205754,
+        "head_stillness": 25.736243818633188,
+        "foot_movement": 65.22282928092312
+    },
+    {
+        "bat_angle": 128.6873374395087,
+        "head_stillness": 25.4954724253978,
+        "foot_movement": 65.11620661430344
+    },
+    {
+        "bat_angle": 119.31472502742142,
+        "head_stillness": 25.78235632782762,
+        "foot_movement": 66.8993756134758
+    },
+    {
+        "bat_angle": 122.08717859172557,
+        "head_stillness": 27.725993205520037,
+        "foot_movement": 64.78609178720782
+    },
+    {
+        "bat_angle": 130.84528553617258,
+        "head_stillness": 27.730771084092567,
+        "foot_movement": 64.55785703444091
+    },
+    {
+        "bat_angle": 112.09332904529404,
+        "head_stillness": 27.072072774183866,
+        "foot_movement": 61.0164865810535
+    },
+    {
+        "bat_angle": 103.31352002470231,
+        "head_stillness": 27.09937473613437,
+        "foot_movement": 58.20110592990987
+    },
+    {
+        "bat_angle": 98.05838758673019,
+        "head_stillness": 27.118615426310846,
+        "foot_movement": 56.0187881604056
+    },
+    {
+        "bat_angle": 92.93877756528047,
+        "head_stillness": 27.747655951961423,
+        "foot_movement": 57.76567098365124
+    },
+    {
+        "bat_angle": 72.40205856771638,
+        "head_stillness": 27.448175247710903,
+        "foot_movement": 55.606375094673425
+    },
+    {
+        "bat_angle": 70.06729531090792,
+        "head_stillness": 27.15026296317718,
+        "foot_movement": 55.8270748963994
+    },
+    {
+        "bat_angle": 118.69251842088397,
+        "head_stillness": 27.365727208899944,
+        "foot_movement": 57.232221773517125
+    },
+    {
+        "bat_angle": 127.52385815289199,
+        "head_stillness": 28.486216555172327,
+        "foot_movement": 56.26792784757709
+    },
+    {
+        "bat_angle": 130.26251944082432,
+        "head_stillness": 28.093715612145758,
+        "foot_movement": 55.0468638988709
+    },
+    {
+        "bat_angle": 125.36624126358774,
+        "head_stillness": 27.88058049371779,
+        "foot_movement": 54.81711369261355
+    },
+    {
+        "bat_angle": 128.1792174708993,
+        "head_stillness": 27.043073274083547,
+        "foot_movement": 55.296875054276086
+    },
+    {
+        "bat_angle": 131.02247375385468,
+        "head_stillness": 26.087184030671494,
+        "foot_movement": 55.39594415969368
+    },
+    {
+        "bat_angle": 126.65396373151987,
+        "head_stillness": 25.85996991680518,
+        "foot_movement": 55.76814649536157
+    },
+    {
+        "bat_angle": 122.77278371334558,
+        "head_stillness": 25.777715967195164,
+        "foot_movement": 56.343745565264435
+    },
+    {
+        "bat_angle": 126.12991097040754,
+        "head_stillness": 26.84902291982601,
+        "foot_movement": 57.066331203133416
+    },
+    {
+        "bat_angle": 76.54065548666301,
+        "head_stillness": 29.505532595031124,
+        "foot_movement": 57.35824135209825
+    },
+    {
+        "bat_angle": 89.09492924163249,
+        "head_stillness": 29.17978755395083,
+        "foot_movement": 58.51735846291452
+    },
+    {
+        "bat_angle": 84.91723174438641,
+        "head_stillness": 29.295190142499802,
+        "foot_movement": 61.0026807630777
+    },
+    {
+        "bat_angle": 83.15451442667825,
+        "head_stillness": 27.365557243345805,
+        "foot_movement": 63.23686206498265
+    },
+    {
+        "bat_angle": 85.88901422627758,
+        "head_stillness": 27.494947056283888,
+        "foot_movement": 63.60202989069224
+    },
+    {
+        "bat_angle": 48.91953906116419,
+        "head_stillness": 29.71712357749076,
+        "foot_movement": 65.02923434478627
+    },
+    {
+        "bat_angle": 61.27142975225081,
+        "head_stillness": 35.15112707341973,
+        "foot_movement": 63.26357098743055
+    },
+    {
+        "bat_angle": 98.29294458011162,
+        "head_stillness": 34.69894438890009,
+        "foot_movement": 63.722857708331006
+    },
+    {
+        "bat_angle": 109.42352326128076,
+        "head_stillness": 34.94723437822244,
+        "foot_movement": 64.9733699159364
+    },
+    {
+        "bat_angle": 124.47172005532892,
+        "head_stillness": 35.40288406592619,
+        "foot_movement": 73.03130055594004
+    },
+    {
+        "bat_angle": 136.40638199807694,
+        "head_stillness": 35.329682676360484,
+        "foot_movement": 74.70128576622665
+    },
+    {
+        "bat_angle": 124.12506002794419,
+        "head_stillness": 33.47995482657862,
+        "foot_movement": 76.42389388980538
+    },
+    {
+        "bat_angle": 136.81016563930513,
+        "head_stillness": 32.47409654237049,
+        "foot_movement": 77.7828318078369
+    },
+    {
+        "bat_angle": 140.919537400606,
+        "head_stillness": 33.03028694781486,
+        "foot_movement": 80.3469196693308
+    },
+    {
+        "bat_angle": 146.44618881320312,
+        "head_stillness": 33.534287714465506,
+        "foot_movement": 81.935988357933
+    },
+    {
+        "bat_angle": 143.78047131945698,
+        "head_stillness": 32.76905474463682,
+        "foot_movement": 82.8927828083752
+    },
+    {
+        "bat_angle": 143.79669718894013,
+        "head_stillness": 32.60126846975392,
+        "foot_movement": 79.55472894445631
+    },
+    {
+        "bat_angle": 141.17463732576988,
+        "head_stillness": 30.572363325036438,
+        "foot_movement": 83.70989685988816
+    },
+    {
+        "bat_angle": 143.06126619237295,
+        "head_stillness": 29.583586731647742,
+        "foot_movement": 87.79042911489519
+    },
+    {
+        "bat_angle": 152.8449868152674,
+        "head_stillness": 23.231627870063335,
+        "foot_movement": 89.2560862029757
+    },
+    {
+        "bat_angle": 157.64721706105468,
+        "head_stillness": 18.73926827420506,
+        "foot_movement": 89.64113861164086
+    },
+    {
+        "bat_angle": 154.24987553261397,
+        "head_stillness": 19.941689544978946,
+        "foot_movement": 89.89752610534175
+    },
+    {
+        "bat_angle": 158.08486244976172,
+        "head_stillness": 17.90610078233443,
+        "foot_movement": 89.34772615013512
+    },
+    {
+        "bat_angle": 160.91543918356345,
+        "head_stillness": 17.920001161190708,
+        "foot_movement": 91.2709551322743
+    },
+    {
+        "bat_angle": 164.44410070155152,
+        "head_stillness": 18.064513160348945,
+        "foot_movement": 91.39659308924448
+    },
+    {
+        "bat_angle": 168.14126691121598,
+        "head_stillness": 14.869591551412249,
+        "foot_movement": 92.57933916864945
+    },
+    {
+        "bat_angle": 176.27721575873773,
+        "head_stillness": 13.37187983365719,
+        "foot_movement": 90.45105268630728
+    },
+    {
+        "bat_angle": 176.01951153274706,
+        "head_stillness": 17.63743004017558,
+        "foot_movement": 88.28647913133503
+    },
+    {
+        "bat_angle": 177.20767997867242,
+        "head_stillness": 15.437405693588039,
+        "foot_movement": 88.00257057332392
+    },
+    {
+        "bat_angle": 168.25999182101617,
+        "head_stillness": 12.687489362529101,
+        "foot_movement": 90.08716983688551
+    },
+    {
+        "bat_angle": 170.7114733698095,
+        "head_stillness": 13.971523411440112,
+        "foot_movement": 90.850957073164
+    },
+    {
+        "bat_angle": 163.78860115776942,
+        "head_stillness": 13.661296474522386,
+        "foot_movement": 91.18339712388162
+    },
+    {
+        "bat_angle": 165.3905310582224,
+        "head_stillness": 15.129169373203462,
+        "foot_movement": 90.36621770049297
+    },
+    {
+        "bat_angle": 166.05847384872973,
+        "head_stillness": 14.73584662137514,
+        "foot_movement": 88.72116564119209
+    },
+    {
+        "bat_angle": 159.0369416890159,
+        "head_stillness": 14.134052284269227,
+        "foot_movement": 86.688368698156
+    }
+]

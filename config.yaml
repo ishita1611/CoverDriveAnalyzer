@@ -1,0 +1,3 @@
+bat_angle_threshold: 30        # allowed deviation in degrees
+head_stillness_threshold: 15   # allowed head movement
+foot_movement_threshold: 20    # allowed distance (px)
